@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Case Study 1: Hello World Variations — ConstraintLayout · Dark Dashboard format -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_app" android:padding="20dp">
+    <LinearLayout android:id="@+id/headerCard" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginEnd="44dp" android:orientation="vertical" android:padding="24dp"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <TextView android:id="@+id/chipText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:paddingLeft="14dp" android:paddingTop="6dp" android:paddingRight="14dp" android:paddingBottom="6dp"
+            android:text="CONSTRAINTLAYOUT · STAR CATCHER" android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:text="Star Catcher" android:textColor="#FFFFFF" android:textSize="34sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+            android:text="Wait for the star… then catch it as fast as you can!" android:textColor="#D1FAE5" android:textSize="15sp" />
+    
+    </LinearLayout>
+    <LinearLayout android:id="@+id/contentCard" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginStart="44dp" android:layout_marginTop="18dp"
+        android:gravity="center_horizontal" android:orientation="vertical" android:padding="24dp"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerCard">
+        <TextView android:id="@+id/starScore" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="⭐" android:textColor="#052E22" android:textSize="64sp" android:textStyle="bold" />
+        <TextView android:id="@+id/starStatus" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:gravity="center" android:text="Wait for the star to appear, then catch it as fast as you can! 5 rounds."
+            android:textColor="#065F46" android:textSize="15sp" />
+        <ProgressBar android:id="@+id/starProgress" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="14dp" android:layout_marginTop="18dp"
+            android:max="5" android:progress="0" />
+        <Button android:id="@+id/starPad" android:layout_width="match_parent" android:layout_height="58dp"
+            android:layout_marginTop="20dp" android:text="▶ Start" android:textAllCaps="false"
+            android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" />
+        <Button android:id="@+id/starReset" android:layout_width="match_parent" android:layout_height="58dp"
+            android:layout_marginTop="14dp" android:text="↺ Play Again" android:textAllCaps="false"
+            android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" />
+    
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
